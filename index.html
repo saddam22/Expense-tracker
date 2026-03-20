@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To Do List App</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body class="bg-gray-100 flex justify-center items-center min-h-screen">
+
+<div class="container">
+  <h1>Expense Tracker</h1>
+
+  <div class="balance">
+    <h3>Balance: $<span id="balance">0</span></h3>
+  </div>
+
+  <div class="transaction-form">
+    <input type="text" id="text" placeholder="Enter Description">
+    <input type="number" id="amount" placeholder="Enter Amount">
+    <select id="type">
+      <option value="income">Income</option>
+      <option value="expense">Expense</option>
+    </select>
+    <button id="add-btn">Add Transaction</button>
+  </div>
+
+  <ul id="transactions"></ul>
+
+  <div class="summary">
+    <h4>Total Income: $<span id="income">0</span></h4>
+    <h4>Total Expense: $<span id="expense">0</span></h4>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
